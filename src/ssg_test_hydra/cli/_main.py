@@ -1,7 +1,7 @@
 import click
 
 
-from ssg_test_package.logging import configure_logging, LOG_LEVELS
+from ssg_test_hydra.logging import configure_logging, LOG_LEVELS
 from .cmd_list import cmd_list
 from .cmd_run import cmd_run
 from .cmd_hydra import cmd_hydra

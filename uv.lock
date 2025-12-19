@@ -105,7 +105,7 @@ wheels = [
 ]
 
 [[package]]
-name = "ssg-test-package"
+name = "ssg-test-hydra"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
